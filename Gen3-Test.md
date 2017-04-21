@@ -1,7 +1,7 @@
 Get yocto setup as described here: http://elinux.org/R-Car/Boards/Yocto-Gen3 until steps to source source poky/oe-init-build-env (finish at step 6).
 
     cd $WORK
-    git clone git://git.yoctoproject.org/meta-selinux -b krogoth
+    git clone git://git.yoctoproject.org/meta-selinux -b jethro
     git clone git://git.yoctoproject.org/meta-virtualization -b krogoth
     git clone https://github.com/xen-troops/meta-demo.git -b gen3-test
     . ./poky/oe-init-build-env build-m3ulcb
